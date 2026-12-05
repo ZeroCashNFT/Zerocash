@@ -36,7 +36,8 @@
 <p>2,222 unique ZeroCash PFPs. Pick how many, hit mint, and meet your ZeroCash.</p>
 <div class="mstats"><div class="st"><small>Supply</small><b id="m-sup">2,222</b></div><div class="st"><small>Price</small><b id="m-price">TBA</b></div><div class="st"><small>Max per wallet</small><b id="m-max">TBA</b></div><div class="st"><small>Status</small><b id="m-stat">COMING SOON</b></div></div>
 <div class="bar"><i id="m-bar"></i></div><p class="mrow"><span id="m-count">0 / 2,222 minted</span><span id="m-cd">Mint date TBA</span></p>
-<div class="cta" style="justify-content:flex-start"><div class="qty"><button id="q-" aria-label="Fewer" disabled>&minus;</button><b id="q">1</b><button id="q+" aria-label="More" disabled>+</button></div><button class="btn off" id="mb" disabled>Mint opens soon</button></div>
+<div class="cta" style="justify-content:flex-start"><div class="qty"><button id="q-" aria-label="Fewer" disabled>&minus;</button><b id="q">1</b><button id="q+" aria-label="More" disabled>+</button></div><button class="btn off" id="mb" disabled>Mint opens soon</button><button class="btn wbtn" id="wbtn" type="button" title="Connect your wallet">Connect Wallet</button></div>
+<p class="wstat" id="wstat" role="status" aria-live="polite" hidden></p>
 </div></div></div></section>
 
 <section class="wrap" id="utility" style="padding:64px 20px 10px"><span class="tag">Utility</span><h2 class="f">Hold. Stake. Earn.</h2>
@@ -59,6 +60,18 @@
 
 </section>
 
+<section class="wrap" id="roadmap" style="padding:64px 20px 20px">
+<span class="tag">Roadmap</span><h2 class="f">The Roadmap.</h2>
+<p>Three phases, one chill legend. Token first, NFTs next, then holders earn from the fees.</p>
+<div class="steps">
+<div class="step"><b class="n f">01</b><h3 class="f">Token Launch</h3><p>Zerocash launches on LayerZero with ticker $ZEC. Total supply 1B, buy &amp; sell fee 3% / 3%.</p><span class="tag">Coming soon</span></div>
+<div class="step"><b class="n f">02</b><h3 class="f">NFT Mint</h3><p>Mint your ZeroCash. 2,222 unique PFPs, max 5 per wallet.</p><span class="tag">Price &amp; date TBA</span></div>
+<div class="step"><b class="n f">03</b><h3 class="f">Hold &amp; Auto Earn</h3><p>Hold your NFT to receive a commission share from every $ZEC trading fee. Fees are collected in one dedicated wallet, then shared back to NFT holders — a portion also funds marketing.</p><span class="tag">Planned</span></div>
+<div class="step soon"><b class="n f">04</b><h3 class="f">What&rsquo;s Next</h3><p>The next chapters of Zerocash are still being written.</p><span class="tag">Coming soon</span></div>
+</div>
+<p class="fn">Roadmap phases are plans, not guarantees. Fee split between holders and marketing is not yet determined. Full details: see the Zerocash roadmap document.</p>
+</section>
+
 <section class="wrap army" id="army" style="padding:56px 20px 70px"><div class="two">
 <div><span class="tag">Army</span><h2 class="f">One community. Full chill.</h2><p>Join in, share your ZeroCash creations, and stay up to date.</p>
 <div class="cta" style="justify-content:flex-start"><a class="btn dk" href="#">X</a></div></div>
@@ -68,5 +81,6 @@
 <p><a href="#token">Buy $ZEC</a><a href="#">X</a></p><p>© 2026 ZeroCash. $ZEC is a meme coin with no promise of returns. Only spend what you can afford to lose.</p></div></footer>
 
 <script src="assets/js/main.js"></script>
+<script src="assets/js/wallet.js"></script>
 </body>
 </html>
