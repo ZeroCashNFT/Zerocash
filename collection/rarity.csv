@@ -1,0 +1,46 @@
+trait_type,value,count,percent
+Background,Cream,586,26.4%
+Background,Sky,289,13.0%
+Background,Mint,285,12.8%
+Background,Rose,281,12.6%
+Background,Night City,218,9.8%
+Background,Confetti,179,8.1%
+Background,Starry Night,160,7.2%
+Background,Money Rain,113,5.1%
+Background,Gold Rays,111,5.0%
+Hoodie,Black,781,35.1%
+Hoodie,Navy,302,13.6%
+Hoodie,Forest,255,11.5%
+Hoodie,Crimson,235,10.6%
+Hoodie,Gold,188,8.5%
+Hoodie,White,171,7.7%
+Hoodie,Purple,152,6.8%
+Hoodie,Teal,138,6.2%
+Shades,Black Pixel,1139,51.3%
+Shades,Red,284,12.8%
+Shades,Gold,271,12.2%
+Shades,Blue,255,11.5%
+Shades,Pink,185,8.3%
+Shades,Rainbow,88,4.0%
+Chain,None,1029,46.3%
+Chain,Gold Chain,548,24.7%
+Chain,Silver Chain,314,14.1%
+Chain,Diamond,223,10.0%
+Chain,Bling,108,4.9%
+Hand Item,None,666,30.0%
+Hand Item,Cash,390,17.6%
+Hand Item,Coffee,317,14.3%
+Hand Item,Money Bag,268,12.1%
+Hand Item,Trophy,201,9.0%
+Hand Item,Gold Bar,201,9.0%
+Hand Item,Gem,179,8.1%
+Headwear,None,903,40.6%
+Headwear,Beanie,345,15.5%
+Headwear,Cap,308,13.9%
+Headwear,Headphones,290,13.1%
+Headwear,Party Hat,224,10.1%
+Headwear,Crown,152,6.8%
+Expression,Smile,876,39.4%
+Expression,Smirk,685,30.8%
+Expression,Open,341,15.3%
+Expression,Flat,320,14.4%
