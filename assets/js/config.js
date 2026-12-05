@@ -16,6 +16,11 @@ window.ZEROCASH_CONFIG = {
     totalSupplyLabel: "1B",
     feeBuyPercent: 3,
     feeSellPercent: 3,
+    // Where each 3% trading fee goes (decided by Adnan, 5 Dec 2026):
+    // 2% for NFT holders, 1% for marketing. Fees are collected first in
+    // one dedicated wallet, then the holder share is distributed back.
+    feeForNftHoldersPercent: 2,
+    feeForMarketingPercent: 1,
     // Contract address is not published yet. Leave empty while COMING SOON:
     // the COPY button in the Token section stays disabled on purpose,
     // so it can never show a false "Copied!" message.
