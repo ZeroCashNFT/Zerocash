@@ -56,6 +56,8 @@
     btn.classList.add("on");
     btn.title = account + " — click to disconnect";
     setStatus("Wallet connected — mint opens soon.");
+    // "ok" marks the one green status accent in the stylesheet.
+    if (status) status.classList.add("ok");
   }
 
   function showDisconnected(messageHtml) {
@@ -63,6 +65,7 @@
     btn.textContent = "Connect Wallet";
     btn.classList.remove("on");
     btn.title = "Connect your wallet";
+    if (status) status.classList.remove("ok");
     setStatus(messageHtml || "");
   }
 
