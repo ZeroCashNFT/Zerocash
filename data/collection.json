@@ -1,0 +1,134 @@
+{
+  "collection": "Zerocash",
+  "ticker": "$ZEC",
+  "note": "Gallery data extracted verbatim from the G array in the original single-file HTML (now assets/js/main.js). Field names: t = title, bg = background, d = decoration, p = props, m = mouth, h = hoodie colours, ch = chain flag, sh = shades colour. Only fields present in the source are included per item.",
+  "items": [
+    {
+      "name": "Cash Flex",
+      "background": "#fff4d6",
+      "decoration": "coins",
+      "props": [
+        "cash"
+      ],
+      "mouth": "smirk"
+    },
+    {
+      "name": "Gold Bar",
+      "background": "#1f2f4d",
+      "decoration": "city",
+      "props": [
+        "bar"
+      ]
+    },
+    {
+      "name": "Boss Mode",
+      "background": "#f5bd3f",
+      "decoration": "rays",
+      "props": [
+        "crown",
+        "cigar"
+      ],
+      "mouth": "smirk"
+    },
+    {
+      "name": "Morning Brew",
+      "background": "#d6e6d3",
+      "props": [
+        "coffee"
+      ],
+      "hoodie": [
+        "#3f5d46",
+        "#fff"
+      ]
+    },
+    {
+      "name": "To The Moon",
+      "background": "#14213d",
+      "decoration": "stars",
+      "props": [
+        "rocket",
+        "thumb"
+      ],
+      "mouth": "open"
+    },
+    {
+      "name": "Studio Chill",
+      "background": "#e8d5d5",
+      "props": [
+        "phones"
+      ],
+      "hoodie": [
+        "#8a2b2b",
+        "#fff"
+      ]
+    },
+    {
+      "name": "HODL Cap",
+      "background": "#d9e4ea",
+      "props": [
+        "cap",
+        "gem"
+      ],
+      "hoodie": [
+        "#1f2f4d",
+        "#fff"
+      ],
+      "shades": "#f5bd3f"
+    },
+    {
+      "name": "Champion",
+      "background": "#fff4d6",
+      "decoration": "confetti",
+      "props": [
+        "trophy"
+      ],
+      "mouth": "open"
+    },
+    {
+      "name": "Night Shift",
+      "background": "#0f0f14",
+      "decoration": "city",
+      "props": [
+        "laptop"
+      ],
+      "hoodie": [
+        "#f5bd3f",
+        "#161616"
+      ],
+      "chain": 0,
+      "shades": "#c0392b"
+    },
+    {
+      "name": "Nap Time",
+      "background": "#3f5d46",
+      "decoration": "stars",
+      "props": [
+        "zzz"
+      ],
+      "mouth": "flat"
+    },
+    {
+      "name": "Party ZeroCash",
+      "background": "#e8d5d5",
+      "decoration": "confetti",
+      "props": [
+        "hat",
+        "thumb"
+      ],
+      "mouth": "open"
+    },
+    {
+      "name": "Rich Vibes",
+      "background": "#fff4d6",
+      "decoration": "coins",
+      "props": [
+        "bag"
+      ],
+      "hoodie": [
+        "#1f2f4d",
+        "#fff"
+      ],
+      "shades": "#2c6fbb"
+    }
+  ]
+}
