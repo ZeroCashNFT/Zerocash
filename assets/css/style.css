@@ -156,3 +156,36 @@ html{scroll-behavior:auto}
 .js .rv,.js .gc.rv{opacity:1;transform:none;filter:none;transition:none}
 .gc,.strip img{transition:none}
 }
+
+/* Two-tier gold + one green status accent (body sections only — this block
+   contains no nav/header/footer selectors and no unscoped .btn/.tag rules).
+   Bright gold (--gold) stays reserved for primary buttons, big numbers and
+   heading accents. Ordinary body cards rest on soft gold (--gold-soft) and
+   light up to bright gold on hover. Green (--ok) is used ONLY for the
+   connected-wallet status in the Mint section. */
+:root{--gold-soft:#b8841d;--ok:#4ade80}
+.st{border-color:var(--gold-soft);box-shadow:0 5px 0 var(--gold-soft)}
+.step{border-color:var(--gold-soft);box-shadow:0 6px 0 var(--gold-soft)}
+.gc{border-color:var(--gold-soft);box-shadow:0 6px 0 var(--gold-soft)}
+.gc div{border-bottom-color:var(--gold-soft)}
+.cabox{border-color:var(--gold-soft)}
+.pv{border-color:var(--gold-soft);box-shadow:10px 12px 0 var(--gold-soft)}
+.bar{border-color:var(--gold-soft)}
+.qty{border-color:var(--gold-soft)}
+.two-fig{border-color:var(--gold-soft);box-shadow:8px 8px 0 var(--gold-soft)}
+.strip img{border-color:var(--gold-soft);box-shadow:0 5px 0 var(--gold-soft)}
+.st:hover{border-color:var(--gold);box-shadow:0 8px 0 var(--gold)}
+.step:hover{border-color:var(--gold);box-shadow:0 6px 0 var(--gold)}
+.gc:hover{border-color:var(--gold);box-shadow:0 8px 0 var(--gold)}
+.gc:hover div{border-bottom-color:var(--gold)}
+.cabox:hover{border-color:var(--gold)}
+.pv:hover{border-color:var(--gold);box-shadow:10px 12px 0 var(--gold)}
+.bar:hover{border-color:var(--gold)}
+.qty:hover{border-color:var(--gold)}
+.two-fig:hover{border-color:var(--gold);box-shadow:8px 8px 0 var(--gold)}
+.strip img:hover{border-color:var(--gold);box-shadow:0 5px 0 var(--gold)}
+/* Connected wallet: green border + text on a whisper of green tint.
+   Not connected: the button keeps its normal bright-gold .btn styling. */
+#mint .wbtn.on{background:rgba(74,222,128,.10);color:var(--ok);border-color:var(--ok);box-shadow:0 5px 0 rgba(74,222,128,.45)}
+#mint .wbtn.on:hover{box-shadow:0 2px 0 rgba(74,222,128,.45)}
+#mint .wstat.ok{color:var(--ok)}
