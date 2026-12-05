@@ -35,5 +35,10 @@ window.ZEROCASH_CONFIG = {
     currency: "",
     minted: 0,
     start: null
-  }
+  },
+
+  // The Connect Wallet button in the Mint section is live (EIP-1193).
+  // Connecting never enables minting by itself: mint stays COMING SOON
+  // until the contracts are ready.
+  walletConnectEnabled: true
 };

@@ -94,7 +94,7 @@ const add=(els,cls,step)=>els.forEach((e,i)=>{e.classList.add("rv");if(cls)e.cla
 add(q(".hero > *:not(.word)"));add(q("#collection > *"));add(q(".strip"));
 add(q("#gallery > span,#gallery > h2,#gallery > p"));add(q(".gc"),"",i=>(i%4)*.09);
 add(q(".mint > .pv"),"l");add(q(".mint > div:not(.pv)"),"r");
-add(q("#utility > span,#utility > h2,#utility > p"));add(q(".step"),"",i=>i*.12);add(q("#token > *"));add(q(".army .two > div:not(.two-fig)"),"l");add(q(".army .two-fig"),"r");add(q("footer .wrap"));
+add(q("#utility > span,#utility > h2,#utility > p"));add(q(".step"),"",i=>i*.12);add(q("#token > *"));add(q("#roadmap > span,#roadmap > h2,#roadmap > p"));add(q("#roadmap .step"),"",i=>i*.12);add(q(".army .two > div:not(.two-fig)"),"l");add(q(".army .two-fig"),"r");add(q("footer .wrap"));
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const el=e.target;el.classList.add("in");io.unobserve(el);
 setTimeout(()=>el.classList.remove("rv","in","l","r"),1600+parseFloat(el.style.getPropertyValue("--d"))*1000)}),{threshold:.1,rootMargin:"0px 0px -6% 0px"});
 q(".rv").forEach(e=>io.observe(e))})();
