@@ -123,3 +123,13 @@ nav ul a{font-family:var(--fd);letter-spacing:.06em;text-transform:uppercase;fon
 
 /* Audit fix: mint quantity stepper is disabled while mint is COMING SOON. */
 .qty button:disabled{opacity:.45;cursor:not-allowed}
+
+/* Roadmap section (addition — header/nav/footer untouched) */
+#roadmap .step .tag{margin-top:14px}
+#roadmap .step.soon{opacity:.72}
+#roadmap .step.soon .n{color:var(--cream);opacity:.55}
+
+/* Connect Wallet in the Mint section (addition — header/nav/footer untouched) */
+#mint .wbtn.on{background:var(--gold);color:var(--ink)}
+#mint .wstat{margin:14px 0 0;font-size:13px;opacity:.85}
+#mint .wstat a{color:var(--gold);text-decoration:underline}
