@@ -1,0 +1,746 @@
+[
+  {
+    "id": 1,
+    "name": "Starktron #0001",
+    "image": "assets/img/gallery/0001.png",
+    "attributes": [
+      {
+        "trait_type": "Casing",
+        "value": "Graphite"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Stripes"
+      },
+      {
+        "trait_type": "Screen Lines",
+        "value": "A-l1-acc-l3"
+      },
+      {
+        "trait_type": "Emblem",
+        "value": "Octa Star"
+      },
+      {
+        "trait_type": "Emblem Color",
+        "value": "acc2"
+      },
+      {
+        "trait_type": "Badge",
+        "value": "None"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Starktron #0002",
+    "image": "assets/img/gallery/0002.png",
+    "attributes": [
+      {
+        "trait_type": "Casing",
+        "value": "Teal"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Stripes"
+      },
+      {
+        "trait_type": "Screen Lines",
+        "value": "B-l3-l1-acc"
+      },
+      {
+        "trait_type": "Emblem",
+        "value": "Double Ring"
+      },
+      {
+        "trait_type": "Emblem Color",
+        "value": "acc2"
+      },
+      {
+        "trait_type": "Badge",
+        "value": "None"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Starktron #0003",
+    "image": "assets/img/gallery/0003.png",
+    "attributes": [
+      {
+        "trait_type": "Casing",
+        "value": "Crimson"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Solid"
+      },
+      {
+        "trait_type": "Screen Lines",
+        "value": "E-l3-l1-acc"
+      },
+      {
+        "trait_type": "Emblem",
+        "value": "Octa Star"
+      },
+      {
+        "trait_type": "Emblem Color",
+        "value": "acc"
+      },
+      {
+        "trait_type": "Badge",
+        "value": "Small"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Starktron #0006",
+    "image": "assets/img/gallery/0006.png",
+    "attributes": [
+      {
+        "trait_type": "Casing",
+        "value": "Obsidian"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Stripes"
+      },
+      {
+        "trait_type": "Screen Lines",
+        "value": "D-acc-l3-l1"
+      },
+      {
+        "trait_type": "Emblem",
+        "value": "Solid Star"
+      },
+      {
+        "trait_type": "Emblem Color",
+        "value": "l1"
+      },
+      {
+        "trait_type": "Badge",
+        "value": "Wide"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Starktron #0007",
+    "image": "assets/img/gallery/0007.png",
+    "attributes": [
+      {
+        "trait_type": "Casing",
+        "value": "Sand"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Dots"
+      },
+      {
+        "trait_type": "Screen Lines",
+        "value": "B-l3-l1-acc"
+      },
+      {
+        "trait_type": "Emblem",
+        "value": "Ring Star"
+      },
+      {
+        "trait_type": "Emblem Color",
+        "value": "l1"
+      },
+      {
+        "trait_type": "Badge",
+        "value": "None"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "name": "Starktron #0008",
+    "image": "assets/img/gallery/0008.png",
+    "attributes": [
+      {
+        "trait_type": "Casing",
+        "value": "Sunset"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Stripes"
+      },
+      {
+        "trait_type": "Screen Lines",
+        "value": "D-l1-acc-l3"
+      },
+      {
+        "trait_type": "Emblem",
+        "value": "Double Ring"
+      },
+      {
+        "trait_type": "Emblem Color",
+        "value": "l1"
+      },
+      {
+        "trait_type": "Badge",
+        "value": "Small"
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "name": "Starktron #0011",
+    "image": "assets/img/gallery/0011.png",
+    "attributes": [
+      {
+        "trait_type": "Casing",
+        "value": "Sapphire"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Frame"
+      },
+      {
+        "trait_type": "Screen Lines",
+        "value": "D-l3-l1-acc"
+      },
+      {
+        "trait_type": "Emblem",
+        "value": "Double Ring"
+      },
+      {
+        "trait_type": "Emblem Color",
+        "value": "acc2"
+      },
+      {
+        "trait_type": "Badge",
+        "value": "Wide"
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "name": "Starktron #0015",
+    "image": "assets/img/gallery/0015.png",
+    "attributes": [
+      {
+        "trait_type": "Casing",
+        "value": "Indigo"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Solid"
+      },
+      {
+        "trait_type": "Screen Lines",
+        "value": "B-acc-l3-l1"
+      },
+      {
+        "trait_type": "Emblem",
+        "value": "Double Ring"
+      },
+      {
+        "trait_type": "Emblem Color",
+        "value": "acc2"
+      },
+      {
+        "trait_type": "Badge",
+        "value": "Small"
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "name": "Starktron #0016",
+    "image": "assets/img/gallery/0016.png",
+    "attributes": [
+      {
+        "trait_type": "Casing",
+        "value": "Ivory"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Grid"
+      },
+      {
+        "trait_type": "Screen Lines",
+        "value": "A-l3-l1-acc"
+      },
+      {
+        "trait_type": "Emblem",
+        "value": "Octa Star"
+      },
+      {
+        "trait_type": "Emblem Color",
+        "value": "l1"
+      },
+      {
+        "trait_type": "Badge",
+        "value": "Small"
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "name": "Starktron #0018",
+    "image": "assets/img/gallery/0018.png",
+    "attributes": [
+      {
+        "trait_type": "Casing",
+        "value": "Lavender"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Frame"
+      },
+      {
+        "trait_type": "Screen Lines",
+        "value": "A-l1-acc-l3"
+      },
+      {
+        "trait_type": "Emblem",
+        "value": "Octa Star"
+      },
+      {
+        "trait_type": "Emblem Color",
+        "value": "acc2"
+      },
+      {
+        "trait_type": "Badge",
+        "value": "Wide"
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "name": "Starktron #0027",
+    "image": "assets/img/gallery/0027.png",
+    "attributes": [
+      {
+        "trait_type": "Casing",
+        "value": "Snow"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Solid"
+      },
+      {
+        "trait_type": "Screen Lines",
+        "value": "A-l3-l1-acc"
+      },
+      {
+        "trait_type": "Emblem",
+        "value": "Octa Star"
+      },
+      {
+        "trait_type": "Emblem Color",
+        "value": "acc2"
+      },
+      {
+        "trait_type": "Badge",
+        "value": "Wide"
+      }
+    ]
+  },
+  {
+    "id": 94,
+    "name": "Starktron #0094",
+    "image": "assets/img/gallery/0094.png",
+    "attributes": [
+      {
+        "trait_type": "Casing",
+        "value": "Coral"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Solid"
+      },
+      {
+        "trait_type": "Screen Lines",
+        "value": "A-l3-l1-acc"
+      },
+      {
+        "trait_type": "Emblem",
+        "value": "Octa Star"
+      },
+      {
+        "trait_type": "Emblem Color",
+        "value": "acc"
+      },
+      {
+        "trait_type": "Badge",
+        "value": "Small"
+      }
+    ]
+  },
+  {
+    "id": 42,
+    "name": "Starktron #0042",
+    "image": "assets/img/gallery/0042.png",
+    "attributes": [
+      {
+        "trait_type": "Casing",
+        "value": "Indigo"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Stripes"
+      },
+      {
+        "trait_type": "Screen Lines",
+        "value": "D-l1-acc-l3"
+      },
+      {
+        "trait_type": "Emblem",
+        "value": "Ring Star"
+      },
+      {
+        "trait_type": "Emblem Color",
+        "value": "acc"
+      },
+      {
+        "trait_type": "Badge",
+        "value": "Small"
+      }
+    ]
+  },
+  {
+    "id": 100,
+    "name": "Starktron #0100",
+    "image": "assets/img/gallery/0100.png",
+    "attributes": [
+      {
+        "trait_type": "Casing",
+        "value": "Lavender"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Dots"
+      },
+      {
+        "trait_type": "Screen Lines",
+        "value": "B-l3-l1-acc"
+      },
+      {
+        "trait_type": "Emblem",
+        "value": "Double Ring"
+      },
+      {
+        "trait_type": "Emblem Color",
+        "value": "acc"
+      },
+      {
+        "trait_type": "Badge",
+        "value": "None"
+      }
+    ]
+  },
+  {
+    "id": 111,
+    "name": "Starktron #0111",
+    "image": "assets/img/gallery/0111.png",
+    "attributes": [
+      {
+        "trait_type": "Casing",
+        "value": "Ivory"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Frame"
+      },
+      {
+        "trait_type": "Screen Lines",
+        "value": "F-l3-l1-acc"
+      },
+      {
+        "trait_type": "Emblem",
+        "value": "Ring Star"
+      },
+      {
+        "trait_type": "Emblem Color",
+        "value": "acc2"
+      },
+      {
+        "trait_type": "Badge",
+        "value": "None"
+      }
+    ]
+  },
+  {
+    "id": 222,
+    "name": "Starktron #0222",
+    "image": "assets/img/gallery/0222.png",
+    "attributes": [
+      {
+        "trait_type": "Casing",
+        "value": "Ivory"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Stripes"
+      },
+      {
+        "trait_type": "Screen Lines",
+        "value": "F-l3-l1-acc"
+      },
+      {
+        "trait_type": "Emblem",
+        "value": "Ring Star"
+      },
+      {
+        "trait_type": "Emblem Color",
+        "value": "l1"
+      },
+      {
+        "trait_type": "Badge",
+        "value": "None"
+      }
+    ]
+  },
+  {
+    "id": 333,
+    "name": "Starktron #0333",
+    "image": "assets/img/gallery/0333.png",
+    "attributes": [
+      {
+        "trait_type": "Casing",
+        "value": "Sand"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Frame"
+      },
+      {
+        "trait_type": "Screen Lines",
+        "value": "B-acc-l3-l1"
+      },
+      {
+        "trait_type": "Emblem",
+        "value": "Ring Star"
+      },
+      {
+        "trait_type": "Emblem Color",
+        "value": "acc"
+      },
+      {
+        "trait_type": "Badge",
+        "value": "Wide"
+      }
+    ]
+  },
+  {
+    "id": 444,
+    "name": "Starktron #0444",
+    "image": "assets/img/gallery/0444.png",
+    "attributes": [
+      {
+        "trait_type": "Casing",
+        "value": "Snow"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Frame"
+      },
+      {
+        "trait_type": "Screen Lines",
+        "value": "C-l1-acc-l3"
+      },
+      {
+        "trait_type": "Emblem",
+        "value": "Double Ring"
+      },
+      {
+        "trait_type": "Emblem Color",
+        "value": "acc"
+      },
+      {
+        "trait_type": "Badge",
+        "value": "Small"
+      }
+    ]
+  },
+  {
+    "id": 555,
+    "name": "Starktron #0555",
+    "image": "assets/img/gallery/0555.png",
+    "attributes": [
+      {
+        "trait_type": "Casing",
+        "value": "Sand"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Grid"
+      },
+      {
+        "trait_type": "Screen Lines",
+        "value": "A-acc-l3-l1"
+      },
+      {
+        "trait_type": "Emblem",
+        "value": "Double Ring"
+      },
+      {
+        "trait_type": "Emblem Color",
+        "value": "acc2"
+      },
+      {
+        "trait_type": "Badge",
+        "value": "Wide"
+      }
+    ]
+  },
+  {
+    "id": 666,
+    "name": "Starktron #0666",
+    "image": "assets/img/gallery/0666.png",
+    "attributes": [
+      {
+        "trait_type": "Casing",
+        "value": "Teal"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Frame"
+      },
+      {
+        "trait_type": "Screen Lines",
+        "value": "C-l1-acc-l3"
+      },
+      {
+        "trait_type": "Emblem",
+        "value": "Ring Star"
+      },
+      {
+        "trait_type": "Emblem Color",
+        "value": "l1"
+      },
+      {
+        "trait_type": "Badge",
+        "value": "Wide"
+      }
+    ]
+  },
+  {
+    "id": 777,
+    "name": "Starktron #0777",
+    "image": "assets/img/gallery/0777.png",
+    "attributes": [
+      {
+        "trait_type": "Casing",
+        "value": "Obsidian"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Solid"
+      },
+      {
+        "trait_type": "Screen Lines",
+        "value": "D-acc-l3-l1"
+      },
+      {
+        "trait_type": "Emblem",
+        "value": "Double Ring"
+      },
+      {
+        "trait_type": "Emblem Color",
+        "value": "acc2"
+      },
+      {
+        "trait_type": "Badge",
+        "value": "None"
+      }
+    ]
+  },
+  {
+    "id": 888,
+    "name": "Starktron #0888",
+    "image": "assets/img/gallery/0888.png",
+    "attributes": [
+      {
+        "trait_type": "Casing",
+        "value": "Sand"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Grid"
+      },
+      {
+        "trait_type": "Screen Lines",
+        "value": "E-l1-acc-l3"
+      },
+      {
+        "trait_type": "Emblem",
+        "value": "Solid Star"
+      },
+      {
+        "trait_type": "Emblem Color",
+        "value": "l1"
+      },
+      {
+        "trait_type": "Badge",
+        "value": "Wide"
+      }
+    ]
+  },
+  {
+    "id": 999,
+    "name": "Starktron #0999",
+    "image": "assets/img/gallery/0999.png",
+    "attributes": [
+      {
+        "trait_type": "Casing",
+        "value": "Sunset"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Stripes"
+      },
+      {
+        "trait_type": "Screen Lines",
+        "value": "C-l1-acc-l3"
+      },
+      {
+        "trait_type": "Emblem",
+        "value": "Ring Star"
+      },
+      {
+        "trait_type": "Emblem Color",
+        "value": "acc2"
+      },
+      {
+        "trait_type": "Badge",
+        "value": "None"
+      }
+    ]
+  },
+  {
+    "id": 1111,
+    "name": "Starktron #1111",
+    "image": "assets/img/gallery/1111.png",
+    "attributes": [
+      {
+        "trait_type": "Casing",
+        "value": "Crimson"
+      },
+      {
+        "trait_type": "Background",
+        "value": "Frame"
+      },
+      {
+        "trait_type": "Screen Lines",
+        "value": "A-acc-l3-l1"
+      },
+      {
+        "trait_type": "Emblem",
+        "value": "Double Ring"
+      },
+      {
+        "trait_type": "Emblem Color",
+        "value": "l1"
+      },
+      {
+        "trait_type": "Badge",
+        "value": "Small"
+      }
+    ]
+  }
+]

@@ -1,0 +1,239 @@
+{
+  "Casing": [
+    {
+      "value": "Crimson",
+      "count": 114,
+      "pct": 10.3
+    },
+    {
+      "value": "Sand",
+      "count": 107,
+      "pct": 9.6
+    },
+    {
+      "value": "Teal",
+      "count": 99,
+      "pct": 8.9
+    },
+    {
+      "value": "Sapphire",
+      "count": 97,
+      "pct": 8.7
+    },
+    {
+      "value": "Graphite",
+      "count": 93,
+      "pct": 8.4
+    },
+    {
+      "value": "Coral",
+      "count": 93,
+      "pct": 8.4
+    },
+    {
+      "value": "Indigo",
+      "count": 91,
+      "pct": 8.2
+    },
+    {
+      "value": "Sunset",
+      "count": 90,
+      "pct": 8.1
+    },
+    {
+      "value": "Lavender",
+      "count": 89,
+      "pct": 8.0
+    },
+    {
+      "value": "Snow",
+      "count": 83,
+      "pct": 7.5
+    },
+    {
+      "value": "Obsidian",
+      "count": 78,
+      "pct": 7.0
+    },
+    {
+      "value": "Ivory",
+      "count": 77,
+      "pct": 6.9
+    }
+  ],
+  "Background": [
+    {
+      "value": "Stripes",
+      "count": 248,
+      "pct": 22.3
+    },
+    {
+      "value": "Dots",
+      "count": 243,
+      "pct": 21.9
+    },
+    {
+      "value": "Frame",
+      "count": 219,
+      "pct": 19.7
+    },
+    {
+      "value": "Solid",
+      "count": 209,
+      "pct": 18.8
+    },
+    {
+      "value": "Grid",
+      "count": 192,
+      "pct": 17.3
+    }
+  ],
+  "Screen Lines": [
+    {
+      "value": "A-acc-l3-l1",
+      "count": 75,
+      "pct": 6.8
+    },
+    {
+      "value": "D-l1-acc-l3",
+      "count": 72,
+      "pct": 6.5
+    },
+    {
+      "value": "C-acc-l3-l1",
+      "count": 72,
+      "pct": 6.5
+    },
+    {
+      "value": "E-acc-l3-l1",
+      "count": 71,
+      "pct": 6.4
+    },
+    {
+      "value": "B-l1-acc-l3",
+      "count": 71,
+      "pct": 6.4
+    },
+    {
+      "value": "B-acc-l3-l1",
+      "count": 66,
+      "pct": 5.9
+    },
+    {
+      "value": "C-l1-acc-l3",
+      "count": 65,
+      "pct": 5.9
+    },
+    {
+      "value": "E-l3-l1-acc",
+      "count": 62,
+      "pct": 5.6
+    },
+    {
+      "value": "F-acc-l3-l1",
+      "count": 62,
+      "pct": 5.6
+    },
+    {
+      "value": "D-l3-l1-acc",
+      "count": 61,
+      "pct": 5.5
+    },
+    {
+      "value": "E-l1-acc-l3",
+      "count": 61,
+      "pct": 5.5
+    },
+    {
+      "value": "F-l1-acc-l3",
+      "count": 61,
+      "pct": 5.5
+    },
+    {
+      "value": "A-l1-acc-l3",
+      "count": 58,
+      "pct": 5.2
+    },
+    {
+      "value": "F-l3-l1-acc",
+      "count": 57,
+      "pct": 5.1
+    },
+    {
+      "value": "A-l3-l1-acc",
+      "count": 52,
+      "pct": 4.7
+    },
+    {
+      "value": "D-acc-l3-l1",
+      "count": 51,
+      "pct": 4.6
+    },
+    {
+      "value": "C-l3-l1-acc",
+      "count": 49,
+      "pct": 4.4
+    },
+    {
+      "value": "B-l3-l1-acc",
+      "count": 45,
+      "pct": 4.1
+    }
+  ],
+  "Emblem": [
+    {
+      "value": "Double Ring",
+      "count": 297,
+      "pct": 26.7
+    },
+    {
+      "value": "Octa Star",
+      "count": 280,
+      "pct": 25.2
+    },
+    {
+      "value": "Ring Star",
+      "count": 280,
+      "pct": 25.2
+    },
+    {
+      "value": "Solid Star",
+      "count": 254,
+      "pct": 22.9
+    }
+  ],
+  "Emblem Color": [
+    {
+      "value": "l1",
+      "count": 394,
+      "pct": 35.5
+    },
+    {
+      "value": "acc",
+      "count": 360,
+      "pct": 32.4
+    },
+    {
+      "value": "acc2",
+      "count": 357,
+      "pct": 32.1
+    }
+  ],
+  "Badge": [
+    {
+      "value": "None",
+      "count": 396,
+      "pct": 35.6
+    },
+    {
+      "value": "Small",
+      "count": 376,
+      "pct": 33.8
+    },
+    {
+      "value": "Wide",
+      "count": 339,
+      "pct": 30.5
+    }
+  ]
+}
