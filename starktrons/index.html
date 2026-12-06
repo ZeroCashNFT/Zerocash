@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Starktrons — 1,111 Retro Terminal NFTs on Starknet</title>
+<meta name="description" content="Starktrons is a collection of 1,111 retro terminal NFTs — every unit a unique screen-and-keyboard machine, launching on Starknet.">
+<meta property="og:title" content="Starktrons — Retro Terminal NFTs on Starknet">
+<meta property="og:description" content="1,111 unique retro terminal collectibles. Minting soon on Starknet.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="assets/img/hero.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="assets/img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <a class="brand" href="#top" aria-label="Starktrons home">
+    <img src="assets/img/favicon.png" alt="Starktrons logo" width="38" height="38">
+    <span>STARK<strong>TRONS</strong></span>
+  </a>
+  <nav class="main-nav" aria-label="Main navigation">
+    <a href="#about">About</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#traits">Traits</a>
+    <a href="#roadmap">Roadmap</a>
+    <a href="#mint">Mint</a>
+  </nav>
+  <button id="connectBtn" class="btn btn-wallet" type="button">Connect Wallet</button>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-copy">
+      <p class="eyebrow"><span class="dot"></span> Launching on Starknet · Mint TBA</p>
+      <h1>Retro terminals,<br>minted on <span class="grad">Starknet.</span></h1>
+      <p class="lead">Starktrons is a collection of <strong>1,111</strong> retro terminal collectibles — every unit a one-of-a-kind screen-and-keyboard machine, assembled from 45 traits across 6 categories.</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="#mint">Mint — Coming Soon</a>
+        <a class="btn btn-ghost" href="#gallery">Explore the Gallery</a>
+      </div>
+      <ul class="hero-stats">
+        <li><strong>1,111</strong><span>Total supply</span></li>
+        <li><strong>45</strong><span>Trait variants</span></li>
+        <li><strong>6</strong><span>Trait categories</span></li>
+        <li><strong>1000×1000</strong><span>Artwork</span></li>
+      </ul>
+    </div>
+    <div class="hero-art">
+      <div class="terminal-frame">
+        <img src="assets/img/hero.png" alt="Starktron #0042 — Indigo retro terminal NFT with a Ring Star emblem" width="1000" height="1000">
+        <div class="terminal-caption"><span>Starktron #0042</span><span class="chip">Indigo · Ring Star</span></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="marquee" aria-hidden="true"><div class="marquee-track" id="marqueeTrack"></div></div>
+
+  <!-- ABOUT -->
+  <section id="about" class="section">
+    <p class="section-tag">// About</p>
+    <h2>Old machines. New chain.</h2>
+    <div class="about-grid">
+      <p>Every Starktron is a lovingly drawn retro terminal: a chunky screen, a full keyboard, and a glowing emblem. No two units share the same combination of casing, background, screen lines, emblem, emblem color, and badge.</p>
+      <p>The collection lives on <strong>Starknet</strong>, Ethereum's validity-rollup Layer 2 — fast, cheap, and secured by STARK proofs. Mint details, price, and the contract address will be announced here as soon as they are final. Anything not listed on this page is not official.</p>
+    </div>
+    <div class="cards-3">
+      <article class="card"><h3>1,111 — fixed forever</h3><p>The full collection is generated and final: 1,111 images with matching metadata. No extra supply, no silent additions.</p></article>
+      <article class="card"><h3>Fully trait-driven</h3><p>Each Starktron is composed from 6 trait categories and 45 variants. Rarity is real, countable, and published in the Traits section below.</p></article>
+      <article class="card"><h3>Built for Starknet</h3><p>Connect with Argent X or Braavos. The mint runs natively on Starknet — low fees, Ethereum security.</p></article>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section id="gallery" class="section">
+    <p class="section-tag">// Gallery</p>
+    <h2>Meet the machines</h2>
+    <p class="section-sub">A featured selection from the 1,111. Filter by casing, search by token number, and click any Starktron to inspect its full trait sheet.</p>
+    <div class="gallery-tools">
+      <div class="filter-row" id="casingFilters" role="group" aria-label="Filter by casing"></div>
+      <label class="search-box"><span aria-hidden="true">#</span><input id="gallerySearch" type="search" inputmode="numeric" placeholder="Search token no. — e.g. 42" aria-label="Search by token number"></label>
+    </div>
+    <div class="gallery-grid" id="galleryGrid"></div>
+    <p class="gallery-empty" id="galleryEmpty" hidden>No Starktron matches that filter in the featured selection.</p>
+  </section>
+
+  <!-- TRAITS -->
+  <section id="traits" class="section">
+    <p class="section-tag">// Traits &amp; Rarity</p>
+    <h2>Every trait, counted</h2>
+    <p class="section-sub">Real counts from the final metadata of all 1,111 Starktrons — nothing estimated, nothing rounded up.</p>
+    <div class="traits-grid" id="traitsGrid"></div>
+  </section>
+
+  <!-- ROADMAP -->
+  <section id="roadmap" class="section">
+    <p class="section-tag">// Roadmap</p>
+    <h2>The boot sequence</h2>
+    <ol class="roadmap">
+      <li class="done"><span class="phase">Phase 1</span><h3>Collection generated</h3><p>1,111 Starktrons generated with full metadata and verified trait distribution.</p><span class="status">Complete</span></li>
+      <li class="active"><span class="phase">Phase 2</span><h3>Website &amp; community</h3><p>This website goes live, social channels open, and the allowlist phase begins.</p><span class="status">In progress</span></li>
+      <li><span class="phase">Phase 3</span><h3>Mint on Starknet</h3><p>Contract deployed, mint price and date announced, public mint opens on Starknet.</p><span class="status">Coming soon</span></li>
+      <li><span class="phase">Phase 4</span><h3>Reveal &amp; marketplaces</h3><p>Metadata revealed and the collection listed on Starknet NFT marketplaces for secondary trading.</p><span class="status">Coming soon</span></li>
+    </ol>
+  </section>
+
+  <!-- MINT -->
+  <section id="mint" class="section mint-section">
+    <p class="section-tag">// Mint</p>
+    <h2>Mint your Starktron</h2>
+    <div class="mint-box">
+      <dl class="mint-facts">
+        <div><dt>Network</dt><dd>Starknet</dd></div>
+        <div><dt>Supply</dt><dd>1,111</dd></div>
+        <div><dt>Price</dt><dd id="mintPrice">TBA</dd></div>
+        <div><dt>Date</dt><dd id="mintDate">TBA</dd></div>
+        <div><dt>Contract</dt><dd id="contractAddr">Not deployed yet</dd></div>
+      </dl>
+      <div class="mint-actions">
+        <label class="qty">Quantity
+          <span class="qty-control"><button type="button" id="qtyMinus" aria-label="Decrease quantity">−</button><input id="qtyInput" type="number" value="1" min="1" max="10" aria-label="Mint quantity"><button type="button" id="qtyPlus" aria-label="Increase quantity">+</button></span>
+        </label>
+        <button id="mintBtn" class="btn btn-primary btn-large" type="button" disabled>MINT — COMING SOON</button>
+        <p class="mint-note" id="walletStatus">Connect an Argent X or Braavos wallet to be ready when the mint opens.</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-brand"><img src="assets/img/favicon.png" alt="" width="30" height="30"><span>STARK<strong>TRONS</strong></span></div>
+  <p>1,111 retro terminal NFTs on Starknet. Mint price, date, and contract will only ever be announced on this page.</p>
+  <nav class="footer-links" aria-label="Community links">
+    <a href="#" aria-disabled="true">X — Coming Soon</a>
+    <a href="#" aria-disabled="true">Discord — Coming Soon</a>
+    <a href="#" aria-disabled="true">Telegram — Coming Soon</a>
+  </nav>
+  <p class="copyright">© 2026 Starktrons. All rights reserved.</p>
+</footer>
+
+<!-- TRAIT MODAL -->
+<div class="modal-backdrop" id="traitModal" hidden>
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="modal-close" id="modalClose" type="button" aria-label="Close">×</button>
+    <img id="modalImg" src="" alt="">
+    <h3 id="modalTitle"></h3>
+    <ul class="modal-traits" id="modalTraits"></ul>
+  </div>
+</div>
+
+<script src="assets/js/config.js"></script>
+<script src="assets/js/wallet.js"></script>
+<script src="assets/js/gallery.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
