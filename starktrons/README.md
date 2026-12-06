@@ -40,3 +40,4 @@ or any static host. All paths are relative, so it also works from a subfolder.
   Screen Lines (18), Emblem (4), Emblem Color (3), Badge (3)
 - Metadata `image` fields still contain `ipfs://REPLACE_WITH_CID/...` —
   replace with the real IPFS CID before the contract reveal.
+Live preview: https://nftzero.cash/starktrons/
