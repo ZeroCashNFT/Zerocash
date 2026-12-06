@@ -10,8 +10,6 @@ window.STARKTRONS_CONFIG = {
   contractAddress: "",       // Starknet contract address, once deployed
   maxPerWallet: 10,
   socials: {
-    x: "",                   // e.g. "https://x.com/starktrons"
-    discord: "",
-    telegram: ""
+    x: ""                    // e.g. "https://x.com/starktrons" — X is the only social channel
   }
 };
